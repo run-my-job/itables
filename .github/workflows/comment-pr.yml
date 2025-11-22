@@ -1,14 +1,14 @@
 name: Comment PR
 
 on:
-  pull_request_target:
+  pull_request_target: null
 
 permissions:
   pull-requests: write
 
 jobs:
   comment-pr:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     name: Comment PR
     steps:
       - name: Checkout
